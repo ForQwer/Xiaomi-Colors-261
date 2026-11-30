@@ -1,6 +1,6 @@
 # Xiaomi Colors 261
 
-Xiaomi Colors 261 is an independent Android app for the **Xiaomi 18 Pro Max** (`madrid`). It uses Shizuku to reapply display color profile **261** when the screen wakes and when HyperOS changes the profile while the screen is on. A brief color shift may be visible as the profile is reapplied.
+Xiaomi Colors 261 is an independent Android app for the **Xiaomi 18 Pro Max**. It uses Shizuku to reapply display color profile **261** (found by me to be the old vibrant colorful screen color style) when the screen wakes and when HyperOS changes the profile while the screen is on. A brief color shift may be visible as the profile is reapplied.
 
 Profile reapplication was tested on the European HyperOS build `OS4.0.7.0.XEOEUXM`. The app requires Android 14 or later and Shizuku started with debugging privileges. The wireless setup below works without a computer or root.
 
